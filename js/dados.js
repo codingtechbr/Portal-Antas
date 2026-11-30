@@ -46,7 +46,7 @@ const CIDADES_TEMPO = [
 const PATROCINIOS = {
   topo:    { achei: true, texto: "Lojas, delivery e serviços de Antas no seu celular", botao: "Abrir", link: "https://achei-facil.vercel.app/" },
   lateral: { texto: "Anuncie no Portal Antas Bahia", link: "anuncie.html" },
-  feed:    { achei: true, texto: "Tem um negócio? Coloque no Achei Fácil — 1º mês grátis", botao: "Saiba mais", link: "https://achei-facil.vercel.app/" },
+  feed:    { achei: true, texto: "Tem um negócio? Coloque sua empresa no Achei Fácil", botao: "Saiba mais", link: "https://achei-facil.vercel.app/" },
   artigo:  { texto: "Sua marca dentro das notícias de Antas", link: "anuncie.html" },
   apoiadores: [{ nome: "Achei Fácil", link: "https://achei-facil.vercel.app/" }, "Seu comércio", "Sua farmácia", "Seu supermercado", "Sua loja", "Sua empresa"]
 };

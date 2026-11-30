@@ -30,7 +30,7 @@ const paragrafos = t => String(t || "").split(/\n\s*\n|\n/).map(p => p.trim()).f
 const EXEMPLOS = [
   { id: "achei-facil-vira-aplicativo", categoria: "Cidade", autor: "Redação", data: new Date("2026-11-20T09:00:00"),
     titulo: "Achei Fácil vira aplicativo no dia 30 de novembro",
-    texto: "O guia comercial de Antas chega à Play Store e à App Store no dia 30 de novembro.\n\nLojas, lanchonetes e prestadores de serviço da cidade ficam num só lugar, com contato direto pelo WhatsApp. Comerciantes podem cadastrar a empresa e testar o primeiro mês grátis." }
+    texto: "O guia comercial de Antas chega à Play Store e à App Store no dia 30 de novembro.\n\nLojas, lanchonetes e prestadores de serviço da cidade ficam num só lugar, com contato direto pelo WhatsApp. Comerciantes podem cadastrar a empresa pelo WhatsApp do Achei Fácil." }
 ];
 
 function converter(n, i) {
